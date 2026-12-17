@@ -310,6 +310,8 @@ em { font-style: italic; color: var(--accent); }
 .cert::after { content: ''; position: absolute; right: -40px; top: -40px; width: 140px; height: 140px; border-radius: 50%; background: var(--accent-soft); }
 .cert-seal { flex: none; display: grid; place-items: center; width: 62px; height: 62px; border-radius: 50%; color: var(--on-accent); background: linear-gradient(140deg, var(--accent), var(--accent-strong)); box-shadow: 0 0 0 6px var(--accent-soft); }
 .seal-rose { background: linear-gradient(140deg, #c2506a, var(--burgundy)); color: #fff; box-shadow: 0 0 0 6px var(--rose-soft); }
+.seal-mix { background: linear-gradient(140deg, var(--burgundy), var(--accent-strong)); color: #fff; box-shadow: 0 0 0 6px var(--rose-soft); }
+#certificates .cards-3 .cert { flex-direction: column; gap: 18px; }
 .cert-seal .ic { width: 28px; height: 28px; }
 
 /* ---------- Contact ---------- */
@@ -375,7 +377,7 @@ em { font-style: italic; color: var(--accent); }
     .about-grid { grid-template-columns: 1fr; gap: 56px; }
     .about-photo { width: min(420px, 88%); justify-self: center; }
     .cards-3 { grid-template-columns: 1fr 1fr; }
-    .cards-3 .feature:last-child { grid-column: 1 / -1; }
+    .cards-3 > :nth-child(3):last-child { grid-column: 1 / -1; }
     .contact-card { grid-template-columns: 1fr; padding: 40px; }
 }
 @media (max-width: 640px) {
